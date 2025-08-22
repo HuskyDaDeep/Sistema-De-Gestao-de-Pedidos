@@ -1,0 +1,173 @@
+:root {
+  --bice-blue: #006ba6ff;
+  --black: #000000ff;
+  --light-yellow: #fefee3ff;
+}
+
+body{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--light-yellow);
+}
+h1, h2 {
+    text-align: center;
+    color: white;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+    border-radius: 20px;
+    background-color: var(--bice-blue);
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+nav li {
+    margin: 15px;
+}
+nav li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+form{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   background-color: var(--bice-blue);
+   width: 100%;
+   max-width: 600px;
+   margin: 0 auto;
+   padding: 30px;
+   border-radius: 15px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+form .produtos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 100%;
+}
+
+form input {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+form input:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 153, 122, 0.5);
+}
+
+form button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00997a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #007a60;
+}
+
+form label{
+    color: white;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form a {
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    background-color: #007a60;
+    border-radius: 8px;
+    padding: 10px;
+
+}
+form a:hover {
+    text-decoration: underline;
+    background-color: #005f4a;
+    transform: translateY(-2px);
+}
+
+form p {
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+form select {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+form select:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 153, 122, 0.5);
+}
+
+input[type="checkbox"] {
+      display: none;
+    }
+
+    label.card {
+      display: block;
+      width: 200px;
+      padding: 20px;
+      background: var(--bice-blue);
+      border: 2px solid #ccc;
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+
+    label.card:hover {
+      border-color: #666;
+      transform: translateY(-3px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    input[type="checkbox"]:checked + label.card {
+      border-color: #00997a;
+      background: #007a60;
+      color: white;
+    }
+    label p {
+      margin: 5px 0;
+      color: white;
+    }
+    label h3 {
+      margin: 5px 0;
+      color: white;
+    }
+
